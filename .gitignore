@@ -1,0 +1,43 @@
+# Conda environment
+.conda/
+
+# Python
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Experiment outputs (large / reproducible)
+runs/
+*/runs/
+
+# Temporary files
+a.out
+bt.txt
+temp.*
+trm
+trmp.cpp
+session-*.zip
+
+# Test artifacts
+test_zamba.log
+print_texts.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model caches (if downloaded inside project)
+*.bin
+*.safetensors
+*.pt
+*.pth
+.cache/
